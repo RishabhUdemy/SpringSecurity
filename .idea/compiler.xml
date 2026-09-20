@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="Traditional-Old-In-Memory" />
+        <module name="Traditional_Jsp_SpringMVC_Security" />
       </profile>
     </annotationProcessing>
   </component>
